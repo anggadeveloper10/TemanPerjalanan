@@ -1,0 +1,14 @@
+node_modules/
+dist/
+
+# Environment and local configuration
+.env
+.env.*
+!.env.example
+
+# Local secrets and credentials
+*.pem
+*.key
+*.p12
+*.pfx
+.envrc
